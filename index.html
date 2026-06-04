@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karim's, Rajkot — Imperial Awadh Chronicles</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@200;400;600&family=Rozha+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="canvas-container" id="interactive-canvas-webgl"></div>
+    <div class="luxury-cyber-grid"></div>
+    <div class="vignette-shroud"></div>
+
+    <div class="art-instrument-cursor" id="custom-cursor">
+        <div class="cursor-resonance"></div>
+        <div class="cursor-outer-glow"></div>
+    </div>
+
+    <!-- Master Layout Header Hub -->
+    <header class="shahi-navigation-hub">
+        <div class="nav-container">
+            <div class="brand-monolith magnetic-cta">
+                <span class="sigil-matrix">K</span>
+                <span class="identity-string">KARIM'S</span>
+            </div>
+            
+            <!-- Desktop Layout Navigation Tier -->
+            <nav class="top-menu-links" aria-label="Main Navigation">
+                <a href="#spark" class="menu-link-item magnetic-cta active">Dastarkhwan</a>
+                <a href="#origins" class="menu-link-item magnetic-cta">Itihas</a>
+                <a href="#food-slider-zone" class="menu-link-item magnetic-cta">Zayka</a>
+                <a href="#shahi-elite" class="menu-link-item magnetic-cta">Privé</a>
+                <a href="#invitation" class="menu-link-item magnetic-cta">Aamantran</a>
+            </nav>
+
+            <div class="navigation-right-cluster">
+                <div class="premium-hud-badge magnetic-cta">
+                    <span class="hud-pill-text">EST. 1913</span>
+                </div>
+                <!-- Mechanical Burger Action Element (Mobile / Tablet Only) -->
+                <button class="imperial-burger-trigger magnetic-cta" id="burger-menu-toggle" aria-label="Toggle Navigation Hub" aria-expanded="false">
+                    <span class="burger-bar bar-top"></span>
+                    <span class="burger-bar bar-mid"></span>
+                    <span class="burger-bar bar-bot"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full-Screen Modular Mobile Navigation Canvas Overlay Overlay -->
+    <div class="shahi-mobile-overlay-portal" id="mobile-navigation-overlay">
+        <div class="overlay-mesh-background"></div>
+        <div class="overlay-container-matrix">
+            <nav class="mobile-vertical-menu" aria-label="Mobile Navigation Menu">
+                <a href="#spark" class="mobile-overlay-link"><span>01</span> Dastarkhwan</a>
+                <a href="#origins" class="mobile-overlay-link"><span>02</span> Itihas</a>
+                <a href="#food-slider-zone" class="mobile-overlay-link"><span>03</span> Zayka</a>
+                <a href="#shahi-elite" class="mobile-overlay-link"><span>04</span> Privé</a>
+                <a href="#invitation" class="mobile-overlay-link"><span>05</span> Aamantran</a>
+            </nav>
+            <div class="mobile-overlay-footer">
+                <p>THE RAJKOT LEGACY • EST. 1913</p>
+            </div>
+        </div>
+    </div>
+
+    <main id="playable-chronicle-viewport">
+
+        <section class="chronicle-movement spatial-zone-active" id="spark">
+            <div class="movement-layout dynamic-center">
+                <div class="hero-top-announcement bloom-anim">
+                    <span class="hindi-royal-text">शाही लोगों</span>
+                    <span class="hindi-royal-subtext">के लिए ख़ास</span>
+                </div>
+                <div class="kinetic-text-cluster">
+                    <h1 class="sculpted-heading light-glow" data-splitting>The Grand Dastarkhwan</h1>
+                    <div class="narrative-aperture">
+                        <p class="narrative-prose">
+                            A sensory theater of remembrance. Step into a digital sanctuary sculpted out of fine stone structures, slow-burning embers, and centuries of architectural culinary heritage.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chronicle-movement" id="origins">
+            <div class="movement-layout structural-asymmetric">
+                <div class="prose-column-left">
+                    <span class="movement-tag" data-splitting>Itihas</span>
+                    <h2 class="sculpted-heading" data-splitting>Legacy of India</h2>
+                    <div class="narrative-aperture">
+                        <p class="narrative-prose">
+                            Nurtured inside royal Mughal enclaves and perfected across generations, our secret culinary formulas represent the ultimate gastronomic heritage of the Indian subcontinent. We construct flavors meant for royalty.
+                        </p>
+                    </div>
+                </div>
+                <div class="sculptural-totem-right">
+                    <div class="totem-isolation-wrapper imperial-carving-border">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1200&q=80" alt="Imperial Mughal Tandoor" class="totem-texture-source" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overhauled Slider Section (Eliminated Rigid Viewport Clipping Heights) -->
+        <section class="chronicle-movement horizontal-showcase-panel" id="food-slider-zone">
+            <div class="slider-header-wrapper">
+                <div class="slider-intro-sticky">
+                    <span class="movement-tag">Zayka-E-Khas</span>
+                    <h2 class="sculpted-heading">The Imperial Vault</h2>
+                </div>
+                
+                <!-- Automated & Mechanical System Action Panel Hub -->
+                <div class="slider-instrumentation-hud">
+                    <p class="slider-hint-text" id="marquee-status-readout">[ System Auto-Drifting ]</p>
+                    <div class="hud-buttons-row">
+                        <button class="vault-ctrl-btn magnetic-cta" id="vault-move-left" aria-label="Steer Slider Left">
+                            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/></svg>
+                        </button>
+                        <button class="vault-ctrl-btn magnetic-cta" id="vault-toggle-pause" aria-label="Pause Auto-Drift">
+                            <span class="state-icon pause-icon" style="display:inline;">
+                                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                            </span>
+                            <span class="state-icon play-icon" style="display:none;">
+                                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                            </span>
+                        </button>
+                        <button class="vault-ctrl-btn magnetic-cta" id="vault-move-right" aria-label="Steer Slider Right">
+                            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="marquee-window-viewport">
+                <div class="food-slider-viewport" id="food-carousel-track">
+                    
+                    <div class="food-slide-card mega-reserve-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Whole Roasted Bakra">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag elite-crimson">Pre-Order Only</span>
+                            <h3>Roasted Bakra with Biryani</h3>
+                            <p class="item-recipe-desc">A whole farm-sourced goat slow braised for 48 hours, presented on royal spiced rice. Requires 48hrs prior notice.</p>
+                            <div class="item-pricing-tier">Imperial Feast • ₹17,999</div>
+                        </div>
+                    </div>
+
+                    <div class="food-slide-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1612690194179-65e8a2bdc470?auto=format&fit=crop&w=800&q=80" alt="Mutton Jahangiri">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag">Shahi Dastarkhwan</span>
+                            <h3>Mutton Jahangiri</h3>
+                            <p class="item-recipe-desc">Select premium mutton pieces slow-stewed in a rich, crimson tomato gravy base infused with ancestral aromatic spices.</p>
+                            <div class="item-pricing-tier">Half ₹559 / Full ₹949</div>
+                        </div>
+                    </div>
+
+                    <div class="food-slide-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80" alt="Tandoori Mutton Burra">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag">Shaan E Tandoor</span>
+                            <h3>Tandoori Mutton Burra</h3>
+                            <p class="item-recipe-desc">Prime tender bone-in cuts of fresh mutton flash-roasted over slow-burning live charcoal furnaces with authentic spices.</p>
+                            <div class="item-pricing-tier">Half ₹899 / Full ₹1349</div>
+                        </div>
+                    </div>
+
+                    <div class="food-slide-card special-highlight-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80" alt="Tandoori Raan">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag elite-crimson">Royal Special</span>
+                            <h3>Tandoori Raan</h3>
+                            <p class="item-recipe-desc">An entire leg of lamb marinated in signature spices and slow stone-baked to fork-tender perfection. Requires 48hrs prior notice.</p>
+                            <div class="item-pricing-tier">Imperial Feast • ₹5,999</div>
+                        </div>
+                    </div>
+
+                    <div class="food-slide-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80" alt="Mutton Seekh Kebab">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag">Shaan E Tandoor</span>
+                            <h3>Mutton Seekh Kebab</h3>
+                            <p class="item-recipe-desc">Finely minced, double-ground spiced mutton meticulously skewered and char-grilled on open pit flame arrays.</p>
+                            <div class="item-pricing-tier">Standard Price • ₹599</div>
+                        </div>
+                    </div>
+
+                    <div class="food-slide-card">
+                        <div class="food-img-frame arch-cutout">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" alt="Kiwi Pineapple Blush">
+                        </div>
+                        <div class="food-card-meta">
+                            <span class="card-category-tag">Beverage Mixology</span>
+                            <h3>Kiwi Pineapple Blush</h3>
+                            <p class="item-recipe-desc">Fresh, vibrant kiwi pulp blended seamlessly with summer pineapples for a crisp, refreshing architectural finish.</p>
+                            <div class="item-pricing-tier">Standard Price • ₹249</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="chronicle-movement" id="shahi-elite">
+            <div class="movement-layout structural-asymmetric">
+                <div class="prose-column-left">
+                    <div class="premium-badge-wrapper">
+                        <span class="premium-pill gold-sheen-anim">VIP Reserve Gate</span>
+                    </div>
+                    <div class="shahi-hindi-header-block">
+                        <h2 class="hindi-royal-text header-bloom">शाही लोगों</h2>
+                        <h3 class="hindi-royal-subtext">के लिए ख़ास</h3>
+                    </div>
+                    <div class="narrative-aperture">
+                        <p class="narrative-prose private-reserve-text">
+                            An exclusive structural node engineered for true premium card holders. Present your digital pass to unlock priority structural lounges, unlisted off-menu historical iterations, and private elite dining halls.
+                        </p>
+                    </div>
+                </div>
+                <div class="sculptural-totem-right exclusive-card-interactive-field">
+                    <div class="totem-isolation-wrapper elite-card-frame">
+                        <div class="interactive-shahi-vault-card" id="premium-card-asset">
+                            <div class="card-inner-sheen"></div>
+                            <div class="card-branding">
+                                <span class="card-logo">K</span>
+                                <span class="card-tier-label">SHAHI PRIVÉ</span>
+                            </div>
+                            <div class="card-holder-meta">
+                                <p class="meta-label">PREMIUM PLATINUM NODE</p>
+                                <p class="meta-serial">1913 • RAJKOT • MEMBERSHIP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chronicle-movement" id="invitation">
+            <div class="movement-layout dynamic-center">
+                <div class="kinetic-text-cluster">
+                    <span class="movement-tag">Aamantran</span>
+                    <h2 class="sculpted-heading light-glow">Cross The Void</h2>
+                    <div class="narrative-aperture">
+                        <p class="narrative-prose">
+                            Your seat at our live royal charcoal hearth stands prepared.<br/>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="spatial-coordinates-group">
+                    <address class="geographic-text">
+                        First Floor, West Gate-2, Near Madhapar Chowkdi, Rajkot, Gujarat <br/>
+                    </address>
+                    <div class="nexus-action-box" style="margin-top: 20px;">
+                        <a href="https://maps.google.com" target="_blank" rel="noopener" class="interactive-nexus-trigger magnetic-cta">
+                            <span>Open Spatial Route Matrix</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
